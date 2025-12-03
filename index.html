@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurabh Yadav - Futuristic Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Floating Name -->
+    <div class="floating-name">Saurabh Yadav</div>
+
+    <!-- Floating Tech Stack -->
+    <div class="floating-tech-stack">
+        <i class="fab fa-python tech-icon" style="--i:1; --x:10vw; --y:20vh;"></i>
+        <i class="fab fa-android tech-icon" style="--i:2; --x:80vw; --y:15vh;"></i>
+        <i class="fab fa-html5 tech-icon" style="--i:3; --x:20vw; --y:80vh;"></i>
+        <i class="fab fa-css3-alt tech-icon" style="--i:4; --x:70vw; --y:70vh;"></i>
+        <i class="fab fa-js tech-icon" style="--i:5; --x:40vw; --y:30vh;"></i>
+        <i class="fas fa-brain tech-icon" style="--i:6; --x:85vw; --y:60vh;" title="AI/ML"></i>
+    </div>
+
+    <!-- Desktop Container -->
+    <div class="desktop">
+        <!-- Desktop Icons Grid -->
+        <div class="desktop-icons">
+            <div class="icon" data-window="about">
+                <div class="icon-img"><i class="fas fa-user-astronaut"></i></div>
+                <div class="icon-label">About Me</div>
+            </div>
+            <div class="icon" data-window="projects">
+                <div class="icon-img"><i class="fas fa-folder-open"></i></div>
+                <div class="icon-label">Projects</div>
+            </div>
+            <div class="icon" data-window="skills">
+                <div class="icon-img"><i class="fas fa-microchip"></i></div>
+                <div class="icon-label">Skills</div>
+            </div>
+            <div class="icon" data-window="contact">
+                <div class="icon-img"><i class="fas fa-envelope-open-text"></i></div>
+                <div class="icon-label">Contact</div>
+            </div>
+            <div class="icon" data-window="resume">
+                <div class="icon-img"><i class="fas fa-file-alt"></i></div>
+                <div class="icon-label">Resume</div>
+            </div>
+        </div>
+
+        <!-- Windows Container -->
+        <div class="windows-container">
+            <!-- About Window -->
+            <div class="window" id="window-about">
+                <div class="title-bar">
+                    <div class="title-bar-controls">
+                        <div class="control close"></div>
+                        <div class="control minimize"></div>
+                        <div class="control maximize"></div>
+                    </div>
+                    <div class="title-text">About Me</div>
+                </div>
+                <div class="window-content">
+                    <h2>Saurabh Yadav</h2>
+                    <p>BCA Student | ML Enthusiast | App Developer</p>
+                    <hr>
+                    <p>
+                        My name is Saurabh Yadav.
+                        I am a BCA student with a strong interest in Machine Learning,
+                        App Development, Python, and Generative AI.
+                        I love building intelligent systems and creative digital tools.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Projects Window -->
+            <div class="window" id="window-projects">
+                <div class="title-bar">
+                    <div class="title-bar-controls">
+                        <div class="control close"></div>
+                        <div class="control minimize"></div>
+                        <div class="control maximize"></div>
+                    </div>
+                    <div class="title-text">Projects</div>
+                </div>
+                <div class="window-content">
+                    <div class="project-grid">
+                        <div class="project-card">
+                            <i class="fas fa-brain"></i>
+                            <h3>ML Classification</h3>
+                            <p>Student Performance Model</p>
+                        </div>
+                        <div class="project-card">
+                            <i class="fas fa-tools"></i>
+                            <h3>Auto-Task Tool</h3>
+                            <p>Python Automation Script</p>
+                        </div>
+                        <div class="project-card">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h3>Android App</h3>
+                            <p>Simple Utility App</p>
+                        </div>
+                        <div class="project-card">
+                            <i class="fas fa-robot"></i>
+                            <h3>Gen-AI Tool</h3>
+                            <p>Prompt Engineering Tool</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Window -->
+            <div class="window" id="window-skills">
+                <div class="title-bar">
+                    <div class="title-bar-controls">
+                        <div class="control close"></div>
+                        <div class="control minimize"></div>
+                        <div class="control maximize"></div>
+                    </div>
+                    <div class="title-text">Skills</div>
+                </div>
+                <div class="window-content">
+                    <ul class="skills-list">
+                        <li><i class="fab fa-python"></i> Python</li>
+                        <li><i class="fas fa-brain"></i> Machine Learning</li>
+                        <li><i class="fas fa-network-wired"></i> Deep Learning Basics</li>
+                        <li><i class="fab fa-android"></i> App Development</li>
+                        <li><i class="fas fa-magic"></i> Generative AI</li>
+                        <li><i class="fas fa-server"></i> APIs</li>
+                        <li><i class="fab fa-html5"></i> HTML / CSS / JS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact Window -->
+            <div class="window" id="window-contact">
+                <div class="title-bar">
+                    <div class="title-bar-controls">
+                        <div class="control close"></div>
+                        <div class="control minimize"></div>
+                        <div class="control maximize"></div>
+                    </div>
+                    <div class="title-text">Contact</div>
+                </div>
+                <div class="window-content">
+                    <div class="contact-links">
+                        <a href="#" class="contact-item"><i class="fas fa-envelope"></i> Email</a>
+                        <a href="#" class="contact-item"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="contact-item"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resume Window (Placeholder for download logic) -->
+            <div class="window" id="window-resume">
+                <div class="title-bar">
+                    <div class="title-bar-controls">
+                        <div class="control close"></div>
+                        <div class="control minimize"></div>
+                        <div class="control maximize"></div>
+                    </div>
+                    <div class="title-text">Resume</div>
+                </div>
+                <div class="window-content" style="text-align: center;">
+                    <p>Click below to download my resume.</p>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download Resume</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- macOS Dock -->
+        <div class="dock-container">
+            <div class="dock">
+                <div class="dock-item" data-window="about" title="About Me">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+                <div class="dock-item" data-window="projects" title="Projects">
+                    <i class="fas fa-folder-open"></i>
+                </div>
+                <div class="dock-item" data-window="skills" title="Skills">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <div class="dock-item" data-window="contact" title="Contact">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <div class="dock-item" data-window="resume" title="Resume">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/background.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
